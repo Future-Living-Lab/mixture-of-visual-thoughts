@@ -1,0 +1,5 @@
+- vsr:
+  target: locals.datasets.eval.conv_format.SpatialScoreDataset
+  params:
+    meta_path: /home/jackson.lzj/data/MoVT-Eval/SpatialScore/SpatialScore-Hard.json
+    base_dir: /home/jackson.lzj/data/MoVT-Eval/SpatialScore/base/

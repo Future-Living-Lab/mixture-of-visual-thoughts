@@ -1,0 +1,5 @@
+- vstar:
+  target: locals.datasets.eval.conv_format.VStarDataset
+  params:
+    path: /data/oss_bucket_0/xiaoguo.lzj/data/vstar_bench/test_questions.jsonl
+    image_dir: /data/oss_bucket_0/xiaoguo.lzj/data/vstar_bench/
